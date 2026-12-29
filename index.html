@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Our Wedding Registry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Libre+Caslon+Text&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Palette: change the site's colors here */
+  --navy:#14294b; --blue:#3f6fa8; --mist:#edf3f9; --line:#cfdcea; --white:#fff; --gold:#c6a664;
+  --body:Figtree,system-ui,sans-serif; --serif:"Libre Caslon Text",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--white);color:var(--navy);font:400 1rem/1.5 var(--body)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+header{background:var(--navy);color:var(--white);text-align:center;padding:64px 20px 84px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:18px;
+  background:radial-gradient(circle at 18px 18px,var(--white) 17px,transparent 17.6px) 50% 0/36px 18px repeat-x}
+header h1{margin:0;font:400 clamp(3rem,10vw,5.6rem)/1.05 "Pinyon Script",cursive}
+header p{max-width:34em;margin:14px auto 0;color:#dbe6f2;font-size:1.0625rem}
+.sprig{position:absolute;top:50%;width:250px;height:300px;color:#6f98c8;transform:translateY(-51%)}
+.sprig.l{left:max(-20px,calc(50% - 620px))}
+.sprig.r{right:max(-20px,calc(50% - 620px));transform:translateY(-51%) scaleX(-1)}
+@media(max-width:1180px){.sprig{display:none}}
+
+nav{position:sticky;top:0;z-index:2;background:var(--white);border-bottom:1px solid var(--line)}
+nav ul{display:flex;justify-content:center;gap:clamp(18px,5vw,48px);list-style:none;margin:0;padding:0}
+nav a{display:block;padding:16px 2px 13px;text-decoration:none;font-weight:500;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--gold)}
+
+section{padding:72px 0 24px}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:2px solid var(--gold)}
+h2{margin:0;font:400 clamp(2rem,5vw,2.75rem)/1.15 var(--serif)}
+.sec p{margin:0;color:var(--blue);font-weight:500}
+
+.item{display:grid;grid-template-columns:230px 1fr;gap:20px 36px;padding:30px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+h3{margin:0 0 8px;font:400 1.25rem/1.35 var(--serif);text-wrap:balance}
+.more{display:inline-block;padding:4px 0;font-size:.9375rem;color:var(--blue);text-underline-offset:3px}
+.more:hover{color:var(--navy)}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.opts a{display:flex;flex-direction:column;height:100%;padding:16px 18px;border-radius:10px;background:var(--mist);text-decoration:none;transition:background .15s,color .15s}
+.opts a:hover{background:var(--navy);color:var(--white)}
+.opts b{font-weight:600;line-height:1.35}
+.note{margin:3px 0 14px;font-size:.9375rem;color:#41587a}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.875rem;font-weight:500;color:#2f5c93}
+.opts a:hover .note,.opts a:hover .foot{color:#dbe6f2}
+.dots{display:flex;gap:5px}
+.dots i{width:16px;height:16px;border-radius:50%;border:1px solid #9db3cc}
+.navy{background:var(--navy)}.blue{background:#5b8fce}.white{background:#fff}.gold{background:var(--gold)}
+.black{background:#26282c}.wood{background:#b98a5e}.steel{background:linear-gradient(135deg,#f2f4f6,#9aa5b1)}.glass{background:linear-gradient(135deg,#fff 45%,#cfe3f2 46%)}
+@media(max-width:760px){.item{grid-template-columns:1fr}section{padding-top:52px}}
+
+footer{margin-top:64px;padding:48px 20px;background:var(--navy);color:#dbe6f2;text-align:center}
+footer strong{display:block;font:400 2.75rem/1.2 "Pinyon Script",cursive;color:var(--white)}
+footer p{margin:8px 0 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="leaf" d="M0 0C10-16 34-20 52-8 38 6 14 10 0 0Z"/>
+<g id="flower"><g fill="#dbe6f2"><ellipse cy="-17" rx="11" ry="16"/><ellipse cy="-17" rx="11" ry="16" transform="rotate(72)"/><ellipse cy="-17" rx="11" ry="16" transform="rotate(144)"/><ellipse cy="-17" rx="11" ry="16" transform="rotate(216)"/><ellipse cy="-17" rx="11" ry="16" transform="rotate(288)"/></g><circle r="7" fill="#c6a664"/></g>
+<symbol id="sprig" viewBox="0 0 250 300"><path d="M40 290C70 210 110 130 200 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<g fill="currentColor"><use href="#leaf" transform="translate(56 250) rotate(5)"/><use href="#leaf" transform="translate(62 236) rotate(-128)"/><use href="#leaf" transform="translate(84 192) rotate(8)"/><use href="#leaf" transform="translate(92 178) rotate(-125)"/><use href="#leaf" transform="translate(122 134) rotate(10)"/><use href="#leaf" transform="translate(134 118) rotate(-122)"/><use href="#leaf" transform="translate(162 82) rotate(12) scale(.85)"/><use href="#leaf" transform="translate(174 68) rotate(-120) scale(.8)"/></g>
+<use href="#flower" transform="translate(202 38)"/><use href="#flower" transform="translate(112 152) scale(.8)"/><use href="#flower" transform="translate(66 232) scale(.6)"/></symbol>
+</defs></svg>
+<header>
+<svg class="sprig l" aria-hidden="true"><use href="#sprig"/></svg><svg class="sprig r" aria-hidden="true"><use href="#sprig"/></svg>
+<h1>Our Wedding Registry</h1>
+<p>Ideas for our first home together, mostly in navy, blue, white and a little soft gold. Each item has a few options to choose from.</p>
+</header>
+<nav aria-label="Sections"><ul><li><a href="#kitchen">Kitchen</a></li><li><a href="#bathroom">Bathroom</a></li><li><a href="#decor">Small decor</a></li></ul></nav>
+<main class="wrap">
+
+<section id="kitchen">
+<div class="sec"><h2>Kitchen</h2><p>From Amazon</p></div>
+
+<div class="item"><div><h3>Kitchen tongs</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=stainless+steel+kitchen+tongs">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00004OCK1" target="_blank" rel="noopener"><b>OXO Good Grips tongs</b><span class="note">12 inch, locking</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0CW1HYSDP" target="_blank" rel="noopener"><b>OXO Good Grips pair</b><span class="note">Set of 2, 9 and 12 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B08W9YK1D8" target="_blank" rel="noopener"><b>OXO silicone-head tongs</b><span class="note">Set of 2, gentle on nonstick</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel and black" title="steel and black"><i class="steel"></i><i class="black"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Spatula &amp; cookware utensil sets</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=silicone+cooking+utensils+set+with+holder">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B091CJTB13" target="_blank" rel="noopener"><b>E-far utensil set</b><span class="note">14 pieces, black silicone</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black and steel" title="black and steel"><i class="black"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0F9W72Q2N" target="_blank" rel="noopener"><b>Onader utensil set</b><span class="note">15 pieces, with holder</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black and steel" title="black and steel"><i class="black"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B089WDF59V" target="_blank" rel="noopener"><b>Black silicone spatulas</b><span class="note">One-piece design</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black" title="black"><i class="black"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Wooden spoons</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=wooden+cooking+spoons+set">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B008H2JLP8" target="_blank" rel="noopener"><b>OXO Good Grips spoons</b><span class="note">Small, medium and large beechwood</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B082VTKNMJ" target="_blank" rel="noopener"><b>Teak utensil set</b><span class="note">8 pieces, with holder</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0C2HJRZTF" target="_blank" rel="noopener"><b>Wooden utensil set</b><span class="note">8 pieces, with holder</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Stainless steel mixing bowls</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=304+stainless+steel+mixing+bowls+with+lids+navy+blue">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0DFPW7GXX" target="_blank" rel="noopener"><b>TeamFar nesting bowls</b><span class="note">Set of 3 with airtight lids</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy and steel" title="navy and steel"><i class="navy"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BZJV9258" target="_blank" rel="noopener"><b>Viking mixing bowls</b><span class="note">10 pieces, lids and non-slip base</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: blue and steel" title="blue and steel"><i class="blue"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0GX9MRD6F" target="_blank" rel="noopener"><b>Bitwav 304 stainless bowls</b><span class="note">Set of 5, food grade, no lids</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Knife set</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=navy+blue+knife+set+with+block">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0H31G4SVG" target="_blank" rel="noopener"><b>Martha Stewart Greeley set</b><span class="note">14 pieces, acacia block</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy and natural wood or woven" title="navy and natural wood or woven"><i class="navy"></i><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0H5T87T57" target="_blank" rel="noopener"><b>Cuisinart Advantage set</b><span class="note">5 knives with blade guards</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy and gold" title="navy and gold"><i class="navy"></i><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0B41YBLF7" target="_blank" rel="noopener"><b>Styled Settings set</b><span class="note">14 pieces, white block, gold blades</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white and gold" title="white and gold"><i class="white"></i><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09Y7C51XJ" target="_blank" rel="noopener"><b>Blue Diamond Sharp Stone set</b><span class="note">14 pieces with block</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Instant Pot</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=instant+pot+6+quart">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00FLYWNYQ" target="_blank" rel="noopener"><b>Instant Pot Duo, 6 quart</b><span class="note">7-in-1, the classic</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B01NBKTPTS" target="_blank" rel="noopener"><b>Instant Pot Duo Plus, 6 quart</b><span class="note">9-in-1</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B08PQ2KWHS" target="_blank" rel="noopener"><b>Instant Pot Pro, 6 quart</b><span class="note">10-in-1</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black" title="black"><i class="black"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>9×13 glass Pyrex pan</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=pyrex+9x13+glass+baking+dish">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00FN3M480" target="_blank" rel="noopener"><b>Pyrex Basics, 3 quart</b><span class="note">Clear glass, no lid</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B00RPQV70Y" target="_blank" rel="noopener"><b>Pyrex Basics pair</b><span class="note">Set of 2, 3 quart each</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B01EB5N8S0" target="_blank" rel="noopener"><b>Pyrex Easy Grab, 3 quart</b><span class="note">With red lid</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09ZLT4FZJ" target="_blank" rel="noopener"><b>Pyrex Deep 9×13</b><span class="note">Extra depth, with lid</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Wooden rolling pin</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=wooden+rolling+pin">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B082HCZ44Z" target="_blank" rel="noopener"><b>Beech rolling pin</b><span class="note">17.6 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0DQ98MPCB" target="_blank" rel="noopener"><b>Classic beechwood pin</b><span class="note">17 inch, with handles</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0H93P95LH" target="_blank" rel="noopener"><b>Simple wooden pin</b><span class="note">35 cm (about 14 inch)</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Meat pounder</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=meat+pounder">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00004UE7C" target="_blank" rel="noopener"><b>Norpro Grip-EZ pounder</b><span class="note">Flat stainless steel</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B08Q28WQ72" target="_blank" rel="noopener"><b>OXO Good Grips tenderizer</b><span class="note">Flat and textured sides</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B092862GV5" target="_blank" rel="noopener"><b>BesDirect tenderizer</b><span class="note">Dual-sided, wooden handle</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven and steel" title="natural wood or woven and steel"><i class="wood"></i><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Utensil crock</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=navy+blue+ceramic+utensil+crock">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0D1GBHR8K" target="_blank" rel="noopener"><b>Hasense ribbed crock</b><span class="note">Porcelain, 7.3 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0DJ5PMTBC" target="_blank" rel="noopener"><b>Hasense utensil holder</b><span class="note">Large ceramic, 7.4 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0DH1V2N6K" target="_blank" rel="noopener"><b>Bicuzat patterned crock</b><span class="note">Large ceramic, navy pattern</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy and white" title="navy and white"><i class="navy"></i><i class="white"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Kitchen &amp; drying towels</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=white+linen+kitchen+towels+lint+free">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B07B2W5JH9" target="_blank" rel="noopener"><b>Solino Home white linen</b><span class="note">Set of 2, 100% linen</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BK1HQZV9" target="_blank" rel="noopener"><b>Solino Home French Stripe</b><span class="note">Set of 2, white and natural linen</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BK1MXFTG" target="_blank" rel="noopener"><b>Solino Home Farmhouse</b><span class="note">Set of 2, white and natural linen</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Hot pads</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=navy+blue+cotton+pot+holders">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B08LPJL8LN" target="_blank" rel="noopener"><b>Gqzluck cotton pot holders</b><span class="note">Set of 4, machine washable</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0CX29BDT8" target="_blank" rel="noopener"><b>VHC Brands braided trivets</b><span class="note">Set of 3, 12 inch, star pattern</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Oven mitts</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=navy+blue+oven+mitts">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0GF4385GR" target="_blank" rel="noopener"><b>Arm &amp; Hammer quilted mitts</b><span class="note">Set of 2, silicone grip</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B08LZP3PPW" target="_blank" rel="noopener"><b>HomWe silicone mitts</b><span class="note">Set of 2, extra long</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0G3HJM98N" target="_blank" rel="noopener"><b>Navy floral mitts</b><span class="note">With matching pot holders, 4 pieces</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Pizza cutter</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=pizza+cutter+wheel">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B08K3STKK1" target="_blank" rel="noopener"><b>OXO Good Grips pizza wheel</b><span class="note">4 inch blade</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black and steel" title="black and steel"><i class="black"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BKTRWZYW" target="_blank" rel="noopener"><b>OXO Good Grips pizza wheel</b><span class="note">3.5 inch blade, thumb guard</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black and steel" title="black and steel"><i class="black"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09BVZSCK5" target="_blank" rel="noopener"><b>OXO Steel pizza wheel</b><span class="note">Stainless blade, thumb guard</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Ice cream scoops</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=ice+cream+scoop">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B08QPWLF7B" target="_blank" rel="noopener"><b>OXO stainless steel scoop</b><span class="note">Curved head, flat edges</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B08Q2CQSC9" target="_blank" rel="noopener"><b>OXO Classic Swipe scoop</b><span class="note">Easy-release swipe</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black and steel" title="black and steel"><i class="black"></i><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B00004OCIW" target="_blank" rel="noopener"><b>OXO Trigger scoop</b><span class="note">Squeeze to release</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Baster</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=turkey+baster">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00L9X2XK2" target="_blank" rel="noopener"><b>OXO angled baster</b><span class="note">Drip-free stand, cleaning brush</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black" title="black"><i class="black"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09Y6RN2G2" target="_blank" rel="noopener"><b>Zulay Kitchen baster</b><span class="note">Stainless steel, silicone bulb</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B01N4G04S1" target="_blank" rel="noopener"><b>Best Utensils baster</b><span class="note">With needles and cleaning brush</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Pyrex measuring cup, 2 cup</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=pyrex+2+cup+glass+measuring+cup">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B00LGLHU0K" target="_blank" rel="noopener"><b>Pyrex Prepware 2-cup</b><span class="note">Clear glass, red markings</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B014TQNTOE" target="_blank" rel="noopener"><b>Pyrex 2-cup, model 6001075</b><span class="note">Clear glass</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0002ITQHS" target="_blank" rel="noopener"><b>Pyrex 2-cup, made in USA</b><span class="note">See “buying options” on the page</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Small shot glass measuring cup</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=mini+pyrex+measuring+cup+shot+glass">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0DS4HHWS6" target="_blank" rel="noopener"><b>Ackers 2 oz measure</b><span class="note">Set of 2, with pour spout</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B086W3ZXPF" target="_blank" rel="noopener"><b>Fox Run mini measure</b><span class="note">Set of 2, 4 oz</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B00KMNZ57I" target="_blank" rel="noopener"><b>Diamond Visions measure</b><span class="note">1 oz shot glass</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: glass" title="glass"><i class="glass"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Pastry brush</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=pastry+brush">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B09NQ3CZZF" target="_blank" rel="noopener"><b>OXO silicone brushes</b><span class="note">Set of 2, large</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: black" title="black"><i class="black"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0HKRPBDLB" target="_blank" rel="noopener"><b>Wooden-handled brushes</b><span class="note">Set of 2, white silicone</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white and natural wood or woven" title="white and natural wood or woven"><i class="white"></i><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09LRHP9K5" target="_blank" rel="noopener"><b>GIR silicone brush</b><span class="note">8 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Wooden cutting board</h3><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=wood+cutting+board+with+juice+groove">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0851385N7" target="_blank" rel="noopener"><b>End-grain acacia board</b><span class="note">17 × 13 inch, juice groove</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BDRMBC1L" target="_blank" rel="noopener"><b>GlowSol acacia board</b><span class="note">Extra large, 24 × 18 inch</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+</section>
+
+<section id="bathroom">
+<div class="sec"><h2>Bathroom</h2><p>From Target</p></div>
+
+<div class="item"><div><h3>Matching sets</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=navy+bathroom+set+with+shower+curtain+and+rugs">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-91194433" target="_blank" rel="noopener"><b>Hearth &amp; Harbor full set</b><span class="note">Waffle curtain, liner, rugs, accessories</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-91194426" target="_blank" rel="noopener"><b>Hearth &amp; Harbor set</b><span class="note">Waffle curtain, liner, hooks, accessories</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-82678314" target="_blank" rel="noopener"><b>Blue Nile Mills towel set</b><span class="note">6 cotton bath, hand and face towels</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-1016109948" target="_blank" rel="noopener"><b>Modern Grid towel set</b><span class="note">10 pieces, ribbed cotton</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Bath mat</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=navy+blue+bath+mat">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-89915935" target="_blank" rel="noopener"><b>American Soft Linen mats</b><span class="note">Set of 2, 100% cotton</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-95042254" target="_blank" rel="noopener"><b>Threshold Patch Stripe rug</b><span class="note">20 × 30 inch, handloomed</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy and blue" title="navy and blue"><i class="navy"></i><i class="blue"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-81781725" target="_blank" rel="noopener"><b>Room Essentials chenille rug</b><span class="note">20 × 32 inch, non-slip</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-88112557" target="_blank" rel="noopener"><b>Threshold Spa Plush rug</b><span class="note">21 × 34 inch, high pile</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Bath towels</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=navy+bath+towels">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-87276534" target="_blank" rel="noopener"><b>Threshold Performance Plus</b><span class="note">100% cotton, heavyweight</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-81781547" target="_blank" rel="noopener"><b>Threshold Total Fresh</b><span class="note">100% cotton, low lint</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-87276545" target="_blank" rel="noopener"><b>Threshold navy stripe</b><span class="note">Quick-dry cotton blend</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Hand towels</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=navy+blue+hand+towels">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-89797527" target="_blank" rel="noopener"><b>American Soft Linen towels</b><span class="note">Set of 4, 100% cotton</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-1005960411" target="_blank" rel="noopener"><b>Regalwoven striped towels</b><span class="note">Set of 4, navy and white</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy and white" title="navy and white"><i class="navy"></i><i class="white"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-90481037" target="_blank" rel="noopener"><b>White Classic towels</b><span class="note">Set of 6, 100% cotton</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Cloth shower curtain</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=navy+cotton+shower+curtain+machine+washable">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-91808745" target="_blank" rel="noopener"><b>Ink+Ivy Imani curtain</b><span class="note">Cotton, machine washable</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy and white" title="navy and white"><i class="navy"></i><i class="white"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-54512015" target="_blank" rel="noopener"><b>Lush Décor Linen Button</b><span class="note">Cotton blend, machine washable</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-18765194" target="_blank" rel="noopener"><b>Threshold waffle weave</b><span class="note">72 × 72 inch, machine washable</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Soap dispensers</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=soap+dispenser+gold">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-94688258" target="_blank" rel="noopener"><b>Hearth &amp; Hand soap pump</b><span class="note">Off-white ceramic, gold top</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: white and gold" title="white and gold"><i class="white"></i><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-90230230" target="_blank" rel="noopener"><b>iDesign York soap pump</b><span class="note">Matte navy ceramic, nickel top</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: navy" title="navy"><i class="navy"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-1003392876" target="_blank" rel="noopener"><b>Frosted soap dispenser</b><span class="note">Light blue, gold-tone pump</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: blue and gold" title="blue and gold"><i class="blue"></i><i class="gold"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Shower caddy</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=gold+shower+caddy">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-90149699" target="_blank" rel="noopener"><b>Better Houseware caddy</b><span class="note">Extra large, rustproof</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: gold" title="gold"><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-16741361" target="_blank" rel="noopener"><b>Ulti-Mate tension pole caddy</b><span class="note">Rustproof aluminum</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-93712215" target="_blank" rel="noopener"><b>iDesign Weston caddy</b><span class="note">Hangs up, metal</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: steel" title="steel"><i class="steel"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Woven toilet basket</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=woven+toilet+paper+basket">More on Target</a></div>
+<ul class="opts">
+<li><a href="https://www.target.com/p/-/A-91870625" target="_blank" rel="noopener"><b>Casafield seagrass baskets</b><span class="note">Set of 2, sized for toilet paper</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-1009025562" target="_blank" rel="noopener"><b>Casafield whitewash basket</b><span class="note">Oval, with handles</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: white" title="white"><i class="white"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-93147040" target="_blank" rel="noopener"><b>Brightroom seagrass bin</b><span class="note">Small, braided</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+</section>
+
+<section id="decor">
+<div class="sec"><h2>Small decor</h2><p>From Target or Amazon</p></div>
+
+<div class="item"><div><h3>Wall-mounted sconces</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=gold+wall+sconces+set+of+2">More on Target</a><br><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=gold+wall+sconces+set+of+2">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0C378Z4D2" target="_blank" rel="noopener"><b>HWH hammered sconce</b><span class="note">Blue outside, gold inside</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: navy and gold" title="navy and gold"><i class="navy"></i><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-91119160" target="_blank" rel="noopener"><b>Safavieh Elvira sconces</b><span class="note">Set of 2, gold leaf</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: gold" title="gold"><i class="gold"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-91119300" target="_blank" rel="noopener"><b>Safavieh Solynn sconces</b><span class="note">Set of 2, gold and clear</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: gold and glass" title="gold and glass"><i class="gold"></i><i class="glass"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0BQ6SLQRL" target="_blank" rel="noopener"><b>Gold LED sconces</b><span class="note">Set of 2, 18 inch, hardwired</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: gold and white" title="gold and white"><i class="gold"></i><i class="white"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Small woven baskets</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=small+woven+storage+baskets">More on Target</a><br><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=small+woven+storage+baskets">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B0F9P2L2SY" target="_blank" rel="noopener"><b>Square paper rope baskets</b><span class="note">Set of 4</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: blue" title="blue"><i class="blue"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-1012333665" target="_blank" rel="noopener"><b>Scalloped wicker baskets</b><span class="note">Set of 2, with handles</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-91946638" target="_blank" rel="noopener"><b>Casafield divided baskets</b><span class="note">Set of 2, 3 sections each</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+
+<div class="item"><div><h3>Wooden bookshelf speakers</h3><a class="more" target="_blank" rel="noopener" href="https://www.target.com/s?searchTerm=wood+bookshelf+speakers+turntable">More on Target</a><br><a class="more" target="_blank" rel="noopener" href="https://www.amazon.com/s?k=wood+bookshelf+speakers+turntable">More on Amazon</a></div>
+<ul class="opts">
+<li><a href="https://www.amazon.com/dp/B016P9HJIA" target="_blank" rel="noopener"><b>Edifier R1280T</b><span class="note">Powered, RCA inputs, brown</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.target.com/p/-/A-91661563" target="_blank" rel="noopener"><b>Edifier R1280DB</b><span class="note">Powered, RCA and Bluetooth, brown</span><span class="foot">Target<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B09LVW5YT8" target="_blank" rel="noopener"><b>Fluance Ai41</b><span class="note">Powered, 90W, white walnut</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: white and natural wood or woven" title="white and natural wood or woven"><i class="white"></i><i class="wood"></i></span></span></a></li>
+<li><a href="https://www.amazon.com/dp/B0F2FCNDRR" target="_blank" rel="noopener"><b>NSY Audio 4-inch pair</b><span class="note">Powered, Bluetooth, walnut</span><span class="foot">Amazon<span class="dots" role="img" aria-label="Color: natural wood or woven" title="natural wood or woven"><i class="wood"></i></span></span></a></li>
+</ul></div>
+</section>
+</main>
+<footer><strong>Thank you</strong><p>Prices and stock can change, so please check the store page before you buy.</p></footer>
+</body>
+</html>
